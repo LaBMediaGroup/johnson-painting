@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Johnson Performance Painting | Quality. Clean. Integrity.</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <div class="nav-logo-icon">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M20 4L4 16H8V34H18V24H22V34H32V16H36L20 4Z" fill="#C5A55A" opacity="0.15"/>
+            <path d="M20 6L6 16.5H9.5V33H17.5V23.5H22.5V33H30.5V16.5H34L20 6Z" stroke="#1B2A4A" stroke-width="1.5" fill="none"/>
+            <rect x="15" y="28" width="10" height="2" rx="1" fill="#C5A55A"/>
+          </svg>
+        </div>
+        <div class="nav-logo-text">
+          <span class="nav-logo-name">JOHNSON</span>
+          <span class="nav-logo-sub">Performance Painting</span>
+        </div>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact" class="nav-cta">Free Estimate</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-slider">
+      <div class="hero-slide hero-slide--before">
+        <img src="assets/deck-before.jpg" alt="Deck before restoration">
+      </div>
+      <div class="hero-slide hero-slide--after">
+        <img src="assets/deck-after.jpg" alt="Deck after restoration">
+      </div>
+      <div class="hero-slider-handle" id="heroSlider">
+        <div class="hero-slider-line"></div>
+        <div class="hero-slider-grip">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <path d="M7 4L3 10L7 16" stroke="white" stroke-width="2" stroke-linecap="round"/>
+            <path d="M13 4L17 10L13 16" stroke="white" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+      <div class="hero-labels">
+        <span class="hero-label hero-label--before">Before</span>
+        <span class="hero-label hero-label--after">After</span>
+      </div>
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-tagline">Quality. Clean. Integrity.</p>
+      <h1 class="hero-title">Johnson Performance<br>Painting</h1>
+      <p class="hero-subtitle">Metro Detroit's trusted painting professionals. Residential, commercial, and specialty finishes — done right the first time.</p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn btn-primary">Get a Free Estimate</a>
+        <a href="tel:2485059855" class="btn btn-outline">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          (248) 505-9855
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">What We Do</span>
+        <h2 class="section-title">Our Services</h2>
+        <p class="section-subtitle">From interior refreshes to historical restorations, we handle every project with the same commitment to quality.</p>
+      </div>
+      <div class="services-grid">
+        <!-- Interior -->
+        <div class="service-card">
+          <div class="service-card-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="#1B2A4A" stroke-width="1.5">
+              <rect x="10" y="6" width="28" height="36" rx="2"/>
+              <line x1="24" y1="6" x2="24" y2="42"/>
+              <circle cx="18" cy="20" r="2" fill="#C5A55A" stroke="none"/>
+              <circle cx="30" cy="20" r="2" fill="#C5A55A" stroke="none"/>
+            </svg>
+          </div>
+          <h3>Interior Painting</h3>
+          <ul>
+            <li>Interior Coating</li>
+            <li>Cabinet Refinishing</li>
+            <li>Basement Ceiling Blackout</li>
+            <li>Drywall &amp; Plaster Repair</li>
+            <li>Caulking</li>
+          </ul>
+        </div>
+        <!-- Exterior -->
+        <div class="service-card">
+          <div class="service-card-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="#1B2A4A" stroke-width="1.5">
+              <path d="M6 20L24 6L42 20"/>
+              <rect x="10" y="20" width="28" height="22" rx="1"/>
+              <rect x="20" y="30" width="8" height="12" fill="none"/>
+            </svg>
+          </div>
+          <h3>Exterior Painting</h3>
+          <ul>
+            <li>Exterior Coating</li>
+            <li>Deck &amp; Fence Refinishing</li>
+            <li>Staining</li>
+            <li>Wood Rot Repair</li>
+            <li>Furniture Refinishing</li>
+          </ul>
+        </div>
+        <!-- Specialty -->
+        <div class="service-card">
+          <div class="service-card-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="#1B2A4A" stroke-width="1.5">
+              <path d="M12 38C12 38 16 30 24 30C32 30 36 38 36 38"/>
+              <path d="M24 30V10"/>
+              <path d="M18 16L24 10L30 16" stroke="#C5A55A"/>
+              <rect x="6" y="38" width="36" height="4" rx="1"/>
+            </svg>
+          </div>
+          <h3>Specialty Finishes</h3>
+          <ul>
+            <li>Lime Wash</li>
+            <li>Historical Restoration</li>
+            <li>New Construction</li>
+            <li>Rental Turnovers</li>
+            <li>Commercial Projects</li>
+          </ul>
+        </div>
+        <!-- Maintenance -->
+        <div class="service-card">
+          <div class="service-card-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="#1B2A4A" stroke-width="1.5">
+              <circle cx="24" cy="24" r="16"/>
+              <path d="M24 12V24L32 28"/>
+            </svg>
+          </div>
+          <h3>Maintenance</h3>
+          <ul>
+            <li>Pressure Washing</li>
+            <li>Window Cleaning</li>
+            <li>Gutter Cleaning</li>
+            <li>Residential &amp; Commercial</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Our Work</span>
+        <h2 class="section-title">See the Difference</h2>
+        <p class="section-subtitle">Every project is a testament to our commitment to quality. Drag the slider to see the transformation.</p>
+      </div>
+      <div class="gallery-grid">
+        <!-- Deck Before/After -->
+        <div class="gallery-item">
+          <div class="ba-slider" id="deckSlider">
+            <img src="assets/deck-after.jpg" alt="Deck after restoration" class="ba-slider__after">
+            <div class="ba-slider__before-wrap">
+              <img src="assets/deck-before.jpg" alt="Deck before restoration" class="ba-slider__before">
+            </div>
+            <div class="ba-slider__handle">
+              <div class="ba-slider__line"></div>
+              <div class="ba-slider__grip">⟺</div>
+            </div>
+          </div>
+          <p class="gallery-caption">Deck Restoration — Complete refinishing from weathered gray to warm natural wood</p>
+        </div>
+        <!-- Diving Board Before/After -->
+        <div class="gallery-item">
+          <div class="ba-slider" id="divingSlider">
+            <img src="assets/diving-board-after.jpg" alt="Diving board after refinish" class="ba-slider__after">
+            <div class="ba-slider__before-wrap">
+              <img src="assets/diving-board-before-1.jpg" alt="Diving board before refinish" class="ba-slider__before">
+            </div>
+            <div class="ba-slider__handle">
+              <div class="ba-slider__line"></div>
+              <div class="ba-slider__grip">⟺</div>
+            </div>
+          </div>
+          <p class="gallery-caption">Pool Diving Board — Professional refinish at high-end residential property</p>
+        </div>
+      </div>
+      <div class="gallery-cta">
+        <p>More transformations coming soon. <a href="#contact">Contact us</a> to discuss your project.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-photo">
+          <img src="assets/jeff-truck.jpg" alt="Jeff Johnson with his work truck">
+          <div class="about-photo-badge">
+            <span class="badge-icon">🇺🇸</span>
+            <span>Serving Metro Detroit</span>
+          </div>
+        </div>
+        <div class="about-content">
+          <span class="section-label">About Us</span>
+          <h2 class="section-title">Meet Jeff Johnson</h2>
+          <p>I started Johnson Performance Painting with a simple belief: every property deserves a quality finish, done clean, with integrity. That's not just a tagline — it's how I approach every single job.</p>
+          <p>From restoring historical homes to refinishing decks, from lime wash finishes to full commercial buildouts, I bring the same level of craft and attention to detail. No shortcuts, no surprises.</p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-number">18+</span>
+              <span class="stat-label">Services</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">100%</span>
+              <span class="stat-label">Satisfaction</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">Local</span>
+              <span class="stat-label">Metro Detroit</span>
+            </div>
+          </div>
+          <div class="about-values">
+            <div class="value">
+              <strong>Quality</strong>
+              <span>Premium materials, expert application, lasting results.</span>
+            </div>
+            <div class="value">
+              <strong>Clean</strong>
+              <span>Respect your property. Leave it better than we found it.</span>
+            </div>
+            <div class="value">
+              <strong>Integrity</strong>
+              <span>Honest pricing, clear communication, no surprises.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <span class="section-label">Get In Touch</span>
+          <h2 class="section-title">Ready to Transform<br>Your Property?</h2>
+          <p>Get a free, no-obligation estimate. We'll assess your project, discuss options, and provide a clear quote — no pressure, no hidden fees.</p>
+          <div class="contact-details">
+            <a href="tel:2485059855" class="contact-phone">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              (248) 505-9855
+            </a>
+            <div class="contact-area">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Serving Metro Detroit &amp; Surrounding Areas</span>
+            </div>
+          </div>
+          <div class="contact-quick">
+            <p class="contact-quick-label">Services Include:</p>
+            <div class="contact-tags">
+              <span>Interior Painting</span>
+              <span>Exterior Painting</span>
+              <span>Historical Restoration</span>
+              <span>Deck Refinishing</span>
+              <span>Cabinet Refinishing</span>
+              <span>Lime Wash</span>
+              <span>Pressure Washing</span>
+              <span>&amp; More</span>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-wrap">
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="John Smith" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="(248) 555-0000" required>
+            </div>
+            <div class="form-group">
+              <label for="service">Service Needed</label>
+              <select id="service" name="service" required>
+                <option value="" disabled selected>Select a service...</option>
+                <optgroup label="Interior">
+                  <option>Interior Painting</option>
+                  <option>Cabinet Refinishing</option>
+                  <option>Basement Ceiling Blackout</option>
+                  <option>Drywall &amp; Plaster Repair</option>
+                </optgroup>
+                <optgroup label="Exterior">
+                  <option>Exterior Painting</option>
+                  <option>Deck / Fence Refinishing</option>
+                  <option>Staining</option>
+                  <option>Wood Rot Repair</option>
+                </optgroup>
+                <optgroup label="Specialty">
+                  <option>Lime Wash</option>
+                  <option>Historical Restoration</option>
+                  <option>Commercial Project</option>
+                  <option>New Construction</option>
+                </optgroup>
+                <optgroup label="Maintenance">
+                  <option>Pressure Washing</option>
+                  <option>Window Cleaning</option>
+                  <option>Gutter Cleaning</option>
+                </optgroup>
+                <option value="other">Other / Not Sure</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Tell Us About Your Project</label>
+              <textarea id="message" name="message" rows="4" placeholder="Brief description of what you need..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Get My Free Estimate</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <strong>JOHNSON</strong> <span>Performance Painting</span>
+          </div>
+          <p>Quality. Clean. Integrity.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#services">Services</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-contact">
+          <a href="tel:2485059855">(248) 505-9855</a>
+          <p>Metro Detroit, Michigan</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Johnson Performance Painting. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
